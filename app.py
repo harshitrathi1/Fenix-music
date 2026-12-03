@@ -8,7 +8,7 @@ from telebot import types
 import yt_dlp
 
 # Render के Environment Variable से टोकन लेगा (या टेस्टिंग के लिए यहाँ अपना नया टोकन डालें)
-BOT_TOKEN = os.environ.get("BOT_TOKEN", "YOUR_NEW_BOT_TOKEN_HERE")
+BOT_TOKEN = os.environ.get("BOT_TOKEN", "9097015158:AAEh7q-c2SsxqKiDfGN8yM_d-eHRp977L9E")
 bot = telebot.TeleBot(BOT_TOKEN, parse_mode="HTML")
 
 app = Flask(__name__)
