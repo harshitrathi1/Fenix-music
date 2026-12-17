@@ -52,7 +52,9 @@ if not FFMPEG:
 # =====================================================================
 # CONFIG  (environment variables override the defaults)
 # =====================================================================
-BOT_TOKEN = os.environ.get("BOT_TOKEN", "9097015158:AAEh7q-c2SsxqKiDfGN8yM_d-eHRp977L9E")
+BOT_TOKEN = os.environ.get("BOT_TOKEN", "").strip()
+if not BOT_TOKEN:
+    raise RuntimeError("BOT_TOKEN environment variable is required; set it in your hosting provider.")
 OWNER_IDS = [int(x) for x in os.environ.get("OWNER_IDS", "6234374746").replace(" ", "").split(",") if x.isdigit()]
 DATA_DIR = os.environ.get("DATA_DIR", ".")
 DB_PATH = os.path.join(DATA_DIR, "music_video_bot.db")
